@@ -51,6 +51,8 @@ class MainWindow(Gtk.ApplicationWindow):
         self.site_list = None
 
         header = Gtk.HeaderBar()
+        header.set_show_title_buttons(True)
+        header.set_decoration_layout(":minimize,maximize,close")
         self.set_titlebar(header)
 
         root = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
