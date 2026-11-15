@@ -1,0 +1,173 @@
+/* Black surfaces with an orange accent. */
+
+window.wayback {
+  background-color: #000000;
+  color: #f4f4f4;
+}
+
+window.wayback headerbar {
+  background-color: #000000;
+  color: #f4f4f4;
+  border-bottom: 1px solid #2a2a2a;
+  box-shadow: none;
+}
+
+window.wayback headerbar label,
+window.wayback headerbar .title {
+  color: #f4f4f4;
+}
+
+window.wayback headerbar windowcontrols {
+  margin: 0 6px;
+}
+
+window.wayback headerbar windowcontrols button {
+  background-color: transparent;
+  color: #ff8a00;
+  border: none;
+  box-shadow: none;
+  border-radius: 6px;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 2px;
+  margin: 0 4px;
+}
+
+window.wayback headerbar windowcontrols button image {
+  color: #ff8a00;
+}
+
+window.wayback headerbar windowcontrols button:hover {
+  background-color: #ff8a00;
+  color: #000000;
+}
+
+window.wayback headerbar windowcontrols button:hover image {
+  color: #000000;
+}
+
+window.wayback label {
+  color: #f4f4f4;
+}
+
+window.wayback label.dim-label {
+  color: #b3b3b3;
+  opacity: 1;
+}
+
+window.wayback label.heading {
+  color: #f4f4f4;
+  font-weight: 600;
+}
+
+window.wayback entry {
+  background-color: #141414;
+  background-image: none;
+  color: #f4f4f4;
+  caret-color: #ff8a00;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  box-shadow: none;
+  min-height: 28px;
+  padding: 6px 10px;
+}
+
+window.wayback entry placeholder {
+  color: #8a8a8a;
+}
+
+window.wayback entry:focus {
+  border-color: #ff8a00;
+  outline-color: rgba(255, 138, 0, 0.4);
+}
+
+window.wayback button {
+  background-color: #1a1a1a;
+  background-image: none;
+  color: #f4f4f4;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 6px 14px;
+}
+
+window.wayback button:hover {
+  background-color: #262626;
+  border-color: #ff8a00;
+}
+
+window.wayback button.suggested-action {
+  background-color: #ff8a00;
+  color: #000000;
+  border-color: #ff8a00;
+}
+
+window.wayback button.suggested-action:hover {
+  background-color: #ff9e33;
+  color: #000000;
+}
+
+window.wayback button.destructive-action {
+  background-color: #c45a00;
+  color: #000000;
+  border-color: #c45a00;
+}
+
+window.wayback button.destructive-action:hover {
+  background-color: #ff8a00;
+  color: #000000;
+}
+
+window.wayback progressbar trough {
+  background-color: #1a1a1a;
+  border: none;
+  border-radius: 999px;
+  min-height: 8px;
+}
+
+window.wayback progressbar progress {
+  background-color: #ff8a00;
+  background-image: none;
+  border-radius: 999px;
+  min-height: 8px;
+}
+
+window.wayback progressbar text {
+  color: #b3b3b3;
+}
+
+window.wayback scrolledwindow {
+  background-color: #0d0d0d;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+}
+
+window.wayback list,
+window.wayback list row {
+  background-color: #0d0d0d;
+  background-image: none;
+  color: #f4f4f4;
+}
+
+window.wayback list row {
+  border-bottom: 1px solid #2a2a2a;
+}
+
+window.wayback list row:last-child {
+  border-bottom: none;
+}
+
+window.wayback textview,
+window.wayback textview text {
+  background-color: #0d0d0d;
+  color: #f4f4f4;
+}
+
+window.wayback textview.log {
+  font-size: 12pt;
+}
+
+window.wayback selection {
+  background-color: #ff8a00;
+  color: #000000;
+}
